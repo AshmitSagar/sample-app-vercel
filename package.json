@@ -1,0 +1,9 @@
+{
+  "name": "sample-app",
+  "version": "1.0.0",
+  "scripts": {
+    "dev:api": "node api/index.js",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm install && npm run build"
+  }
+}
